@@ -30,4 +30,4 @@ To get started with the simulator, download the latest version for your operatin
 👉 **[Download from Releases](../../releases)**
 
 Follow the instructions in the release notes to set up your binary and apply your license key.
-                                                 
+                                                  
